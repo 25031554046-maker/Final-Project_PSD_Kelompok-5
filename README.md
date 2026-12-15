@@ -1,2 +1,2 @@
 # Final-Project_PSD_Kelompok-5
-Pengumpulan file final project mata kuliah Pengolahan Sinyal digital
+Pengumpulan File Final Project Mata Kuliah Pengolahan Sinyal digital Kelompok 5
